@@ -22,6 +22,7 @@ int main()
    cin.ignore(numeric_limits<streamsize>::max(), '\n'); // ✅ clear buffer properly
 switch (choice)
    {
+       
    case '1':
     obj.login();
     break;
